@@ -1,29 +1,421 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-19T03:22:33+00:00",
+  "generatedAt": "2026-12-14T01:03:19+00:00",
   "source": {
     "scope": "merged anonymous catalog archive (active + deprecated)",
     "cityCode": "01",
     "ctp": "05",
     "suitChannel": "4"
   },
-  "totalSeries": 318,
-  "totalCards": 1449,
-  "activeSeries": 307,
-  "activeCards": 1399,
-  "deprecatedSeries": 11,
-  "deprecatedCards": 50,
+  "totalSeries": 328,
+  "totalCards": 1501,
+  "activeSeries": 314,
+  "activeCards": 1440,
+  "deprecatedSeries": 14,
+  "deprecatedCards": 61,
   "sync": {
-    "newSeries": 1,
-    "newCards": 6,
-    "newlyDeprecatedSeries": 0,
-    "newlyDeprecatedCards": 0,
+    "newSeries": 10,
+    "newCards": 52,
+    "newlyDeprecatedSeries": 3,
+    "newlyDeprecatedCards": 11,
     "restoredSeries": 0,
     "restoredCards": 0,
     "supersededSeries": 0,
     "supersededCards": 0
   },
   "series": [
+    {
+      "seriesId": "28530",
+      "seriesName": "羊城通圣诞系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 5,
+      "cards": [
+        {
+          "cardId": "28537",
+          "cardName": "1胖滚猪",
+          "imageFile": "cards/28530/28537.webp",
+          "thumbnailFile": "thumbs/28530/28537.webp"
+        },
+        {
+          "cardId": "28544",
+          "cardName": "2胖滚鸭",
+          "imageFile": "cards/28530/28544.webp",
+          "thumbnailFile": "thumbs/28530/28544.webp"
+        },
+        {
+          "cardId": "28551",
+          "cardName": "3胖滚羊",
+          "imageFile": "cards/28530/28551.webp",
+          "thumbnailFile": "thumbs/28530/28551.webp"
+        },
+        {
+          "cardId": "28558",
+          "cardName": "4胖滚企鹅",
+          "imageFile": "cards/28530/28558.webp",
+          "thumbnailFile": "thumbs/28530/28558.webp"
+        },
+        {
+          "cardId": "28565",
+          "cardName": "5阿花",
+          "imageFile": "cards/28530/28565.webp",
+          "thumbnailFile": "thumbs/28530/28565.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28446",
+      "seriesName": "醒神仔蓝调时刻",
+      "brand": "岭南通·羊城通",
+      "cardCount": 5,
+      "cards": [
+        {
+          "cardId": "28453",
+          "cardName": "听海",
+          "imageFile": "cards/28446/28453.webp",
+          "thumbnailFile": "thumbs/28446/28453.webp"
+        },
+        {
+          "cardId": "28460",
+          "cardName": "Blue Hour",
+          "imageFile": "cards/28446/28460.webp",
+          "thumbnailFile": "thumbs/28446/28460.webp"
+        },
+        {
+          "cardId": "28467",
+          "cardName": "Ready For Rain",
+          "imageFile": "cards/28446/28467.webp",
+          "thumbnailFile": "thumbs/28446/28467.webp"
+        },
+        {
+          "cardId": "28474",
+          "cardName": "Que Sera Sera",
+          "imageFile": "cards/28446/28474.webp",
+          "thumbnailFile": "thumbs/28446/28474.webp"
+        },
+        {
+          "cardId": "28481",
+          "cardName": "蓝调街灯",
+          "imageFile": "cards/28446/28481.webp",
+          "thumbnailFile": "thumbs/28446/28481.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28390",
+      "seriesName": "卷卷小狗系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 6,
+      "cards": [
+        {
+          "cardId": "28398",
+          "cardName": "我愿等你",
+          "imageFile": "cards/28390/28398.webp",
+          "thumbnailFile": "thumbs/28390/28398.webp"
+        },
+        {
+          "cardId": "28404",
+          "cardName": "春暖花开",
+          "imageFile": "cards/28390/28404.webp",
+          "thumbnailFile": "thumbs/28390/28404.webp"
+        },
+        {
+          "cardId": "28411",
+          "cardName": "浪漫偏爱",
+          "imageFile": "cards/28390/28411.webp",
+          "thumbnailFile": "thumbs/28390/28411.webp"
+        },
+        {
+          "cardId": "28418",
+          "cardName": "爱与被爱",
+          "imageFile": "cards/28390/28418.webp",
+          "thumbnailFile": "thumbs/28390/28418.webp"
+        },
+        {
+          "cardId": "28425",
+          "cardName": "爱在山野间",
+          "imageFile": "cards/28390/28425.webp",
+          "thumbnailFile": "thumbs/28390/28425.webp"
+        },
+        {
+          "cardId": "28432",
+          "cardName": "郊游日记",
+          "imageFile": "cards/28390/28432.webp",
+          "thumbnailFile": "thumbs/28390/28432.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28341",
+      "seriesName": "文具君 闲时自乐系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 6,
+      "cards": [
+        {
+          "cardId": "28354",
+          "cardName": "一起吃冰淇淋",
+          "imageFile": "cards/28341/28354.webp",
+          "thumbnailFile": "thumbs/28341/28354.webp"
+        },
+        {
+          "cardId": "28355",
+          "cardName": "取暖",
+          "imageFile": "cards/28341/28355.webp",
+          "thumbnailFile": "thumbs/28341/28355.webp"
+        },
+        {
+          "cardId": "28362",
+          "cardName": "放烟花",
+          "imageFile": "cards/28341/28362.webp",
+          "thumbnailFile": "thumbs/28341/28362.webp"
+        },
+        {
+          "cardId": "28369",
+          "cardName": "汤豆腐",
+          "imageFile": "cards/28341/28369.webp",
+          "thumbnailFile": "thumbs/28341/28369.webp"
+        },
+        {
+          "cardId": "28376",
+          "cardName": "泡汤",
+          "imageFile": "cards/28341/28376.webp",
+          "thumbnailFile": "thumbs/28341/28376.webp"
+        },
+        {
+          "cardId": "28383",
+          "cardName": "雨后",
+          "imageFile": "cards/28341/28383.webp",
+          "thumbnailFile": "thumbs/28341/28383.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28292",
+      "seriesName": "Lemon&Sugar檬檬和糖糖",
+      "brand": "岭南通·羊城通",
+      "cardCount": 6,
+      "cards": [
+        {
+          "cardId": "28299",
+          "cardName": "海滨早午餐",
+          "imageFile": "cards/28292/28299.webp",
+          "thumbnailFile": "thumbs/28292/28299.webp"
+        },
+        {
+          "cardId": "28306",
+          "cardName": "街角咖啡屋",
+          "imageFile": "cards/28292/28306.webp",
+          "thumbnailFile": "thumbs/28292/28306.webp"
+        },
+        {
+          "cardId": "28313",
+          "cardName": "贝果漫游日",
+          "imageFile": "cards/28292/28313.webp",
+          "thumbnailFile": "thumbs/28292/28313.webp"
+        },
+        {
+          "cardId": "28320",
+          "cardName": "假日小食光",
+          "imageFile": "cards/28292/28320.webp",
+          "thumbnailFile": "thumbs/28292/28320.webp"
+        },
+        {
+          "cardId": "28327",
+          "cardName": "夏日早安曲",
+          "imageFile": "cards/28292/28327.webp",
+          "thumbnailFile": "thumbs/28292/28327.webp"
+        },
+        {
+          "cardId": "28334",
+          "cardName": "咖啡小伙伴",
+          "imageFile": "cards/28292/28334.webp",
+          "thumbnailFile": "thumbs/28292/28334.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28110",
+      "seriesName": "卡斯波和丽莎 小动物们系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "28117",
+          "cardName": "卡斯波和丽莎-熊猫",
+          "imageFile": "cards/28110/28117.webp",
+          "thumbnailFile": "thumbs/28110/28117.webp"
+        },
+        {
+          "cardId": "28124",
+          "cardName": "卡斯波和丽莎-小马",
+          "imageFile": "cards/28110/28124.webp",
+          "thumbnailFile": "thumbs/28110/28124.webp"
+        },
+        {
+          "cardId": "28131",
+          "cardName": "卡斯波和丽莎-大象",
+          "imageFile": "cards/28110/28131.webp",
+          "thumbnailFile": "thumbs/28110/28131.webp"
+        },
+        {
+          "cardId": "28138",
+          "cardName": "卡斯波和丽莎-企鹅",
+          "imageFile": "cards/28110/28138.webp",
+          "thumbnailFile": "thumbs/28110/28138.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28106",
+      "seriesName": "宝可梦30周年 最初的伙伴 迦勒尔地区",
+      "brand": "岭南通·羊城通",
+      "cardCount": 3,
+      "cards": [
+        {
+          "cardId": "28107",
+          "cardName": "敲音猴",
+          "imageFile": "cards/28106/28107.webp",
+          "thumbnailFile": "thumbs/28106/28107.webp"
+        },
+        {
+          "cardId": "28108",
+          "cardName": "炎兔儿",
+          "imageFile": "cards/28106/28108.webp",
+          "thumbnailFile": "thumbs/28106/28108.webp"
+        },
+        {
+          "cardId": "28109",
+          "cardName": "泪眼蜥",
+          "imageFile": "cards/28106/28109.webp",
+          "thumbnailFile": "thumbs/28106/28109.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28060",
+      "seriesName": "小螺羊",
+      "brand": "岭南通·羊城通",
+      "cardCount": 5,
+      "cards": [
+        {
+          "cardId": "28067",
+          "cardName": "不凑不凑",
+          "imageFile": "cards/28060/28067.webp",
+          "thumbnailFile": "thumbs/28060/28067.webp"
+        },
+        {
+          "cardId": "28074",
+          "cardName": "哭哭",
+          "imageFile": "cards/28060/28074.webp",
+          "thumbnailFile": "thumbs/28060/28074.webp"
+        },
+        {
+          "cardId": "28081",
+          "cardName": "打雪仗",
+          "imageFile": "cards/28060/28081.webp",
+          "thumbnailFile": "thumbs/28060/28081.webp"
+        },
+        {
+          "cardId": "28088",
+          "cardName": "贴贴",
+          "imageFile": "cards/28060/28088.webp",
+          "thumbnailFile": "thumbs/28060/28088.webp"
+        },
+        {
+          "cardId": "28094",
+          "cardName": "这样才暖和",
+          "imageFile": "cards/28060/28094.webp",
+          "thumbnailFile": "thumbs/28060/28094.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "27997",
+      "seriesName": "喵扎特爱网球系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 8,
+      "cards": [
+        {
+          "cardId": "28004",
+          "cardName": "冠军喵扎特",
+          "imageFile": "cards/27997/28004.webp",
+          "thumbnailFile": "thumbs/27997/28004.webp"
+        },
+        {
+          "cardId": "28010",
+          "cardName": "小小挥拍",
+          "imageFile": "cards/27997/28010.webp",
+          "thumbnailFile": "thumbs/27997/28010.webp"
+        },
+        {
+          "cardId": "28018",
+          "cardName": "妙妙蛙",
+          "imageFile": "cards/27997/28018.webp",
+          "thumbnailFile": "thumbs/27997/28018.webp"
+        },
+        {
+          "cardId": "28025",
+          "cardName": "泡泡挥拍",
+          "imageFile": "cards/27997/28025.webp",
+          "thumbnailFile": "thumbs/27997/28025.webp"
+        },
+        {
+          "cardId": "28031",
+          "cardName": "喵扎特击球",
+          "imageFile": "cards/27997/28031.webp",
+          "thumbnailFile": "thumbs/27997/28031.webp"
+        },
+        {
+          "cardId": "28038",
+          "cardName": "小小击球",
+          "imageFile": "cards/27997/28038.webp",
+          "thumbnailFile": "thumbs/27997/28038.webp"
+        },
+        {
+          "cardId": "28046",
+          "cardName": "最佳搭档",
+          "imageFile": "cards/27997/28046.webp",
+          "thumbnailFile": "thumbs/27997/28046.webp"
+        },
+        {
+          "cardId": "28052",
+          "cardName": "冠军小小",
+          "imageFile": "cards/27997/28052.webp",
+          "thumbnailFile": "thumbs/27997/28052.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "27962",
+      "seriesName": "全职高手 荣耀日常系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "27970",
+          "cardName": "叶修",
+          "imageFile": "cards/27962/27970.webp",
+          "thumbnailFile": "thumbs/27962/27970.webp"
+        },
+        {
+          "cardId": "27977",
+          "cardName": "黄少天",
+          "imageFile": "cards/27962/27977.webp",
+          "thumbnailFile": "thumbs/27962/27977.webp"
+        },
+        {
+          "cardId": "27983",
+          "cardName": "喻文州",
+          "imageFile": "cards/27962/27983.webp",
+          "thumbnailFile": "thumbs/27962/27983.webp"
+        },
+        {
+          "cardId": "27990",
+          "cardName": "王杰希",
+          "imageFile": "cards/27962/27990.webp",
+          "thumbnailFile": "thumbs/27962/27990.webp"
+        }
+      ]
+    },
     {
       "seriesId": "27913",
       "seriesName": "顽顽崽-白日梦想家",
@@ -372,11 +764,15 @@
       "seriesId": "27630",
       "seriesName": "星塔旅人 一周年纪念 免费卡面",
       "brand": "岭南通·羊城通",
+      "deprecated": true,
+      "deprecatedAt": "2026-12-14T01:03:19+00:00",
       "cardCount": 1,
       "cards": [
         {
           "cardId": "27631",
           "cardName": "星途一载",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/27630/27631.webp",
           "thumbnailFile": "thumbs/27630/27631.webp"
         }
@@ -424,41 +820,55 @@
       "seriesId": "27539",
       "seriesName": "王者荣耀授权-王者万象棋系列",
       "brand": "岭南通·羊城通",
+      "deprecated": true,
+      "deprecatedAt": "2026-12-14T01:03:19+00:00",
       "cardCount": 6,
       "cards": [
         {
           "cardId": "27541",
           "cardName": "白歌款",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/27539/27541.webp",
           "thumbnailFile": "thumbs/27539/27541.webp"
         },
         {
           "cardId": "27543",
           "cardName": "香香款",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/27539/27543.webp",
           "thumbnailFile": "thumbs/27539/27543.webp"
         },
         {
           "cardId": "27545",
           "cardName": "小妲己款",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/27539/27545.webp",
           "thumbnailFile": "thumbs/27539/27545.webp"
         },
         {
           "cardId": "27547",
           "cardName": "瑶妹款",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/27539/27547.webp",
           "thumbnailFile": "thumbs/27539/27547.webp"
         },
         {
           "cardId": "27549",
           "cardName": "庄小鱼款",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/27539/27549.webp",
           "thumbnailFile": "thumbs/27539/27549.webp"
         },
         {
           "cardId": "27551",
           "cardName": "常小娥款",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/27539/27551.webp",
           "thumbnailFile": "thumbs/27539/27551.webp"
         }
@@ -1559,6 +1969,90 @@
       ]
     },
     {
+      "seriesId": "26919",
+      "seriesName": "软萌MAO豆腐日记系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "26921",
+          "cardName": "夜空看烟花",
+          "imageFile": "cards/26919/26921.webp",
+          "thumbnailFile": "thumbs/26919/26921.webp"
+        },
+        {
+          "cardId": "26923",
+          "cardName": "草地悄悄话",
+          "imageFile": "cards/26919/26923.webp",
+          "thumbnailFile": "thumbs/26919/26923.webp"
+        },
+        {
+          "cardId": "26925",
+          "cardName": "彩虹音乐会",
+          "imageFile": "cards/26919/26925.webp",
+          "thumbnailFile": "thumbs/26919/26925.webp"
+        },
+        {
+          "cardId": "26927",
+          "cardName": "玩偶小世界",
+          "imageFile": "cards/26919/26927.webp",
+          "thumbnailFile": "thumbs/26919/26927.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "26943",
+      "seriesName": "宝可梦30周年 最初的伙伴 神奥地区",
+      "brand": "岭南通·羊城通",
+      "cardCount": 3,
+      "cards": [
+        {
+          "cardId": "26971",
+          "cardName": "草苗龟",
+          "imageFile": "cards/26943/26971.webp",
+          "thumbnailFile": "thumbs/26943/26971.webp"
+        },
+        {
+          "cardId": "26972",
+          "cardName": "小火焰猴",
+          "imageFile": "cards/26943/26972.webp",
+          "thumbnailFile": "thumbs/26943/26972.webp"
+        },
+        {
+          "cardId": "26973",
+          "cardName": "波加曼",
+          "imageFile": "cards/26943/26973.webp",
+          "thumbnailFile": "thumbs/26943/26973.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "26942",
+      "seriesName": "宝可梦30周年 最初的伙伴 丰缘地区",
+      "brand": "岭南通·羊城通",
+      "cardCount": 3,
+      "cards": [
+        {
+          "cardId": "26944",
+          "cardName": "火稚鸡",
+          "imageFile": "cards/26942/26944.webp",
+          "thumbnailFile": "thumbs/26942/26944.webp"
+        },
+        {
+          "cardId": "26945",
+          "cardName": "木守宫",
+          "imageFile": "cards/26942/26945.webp",
+          "thumbnailFile": "thumbs/26942/26945.webp"
+        },
+        {
+          "cardId": "26946",
+          "cardName": "水跃鱼",
+          "imageFile": "cards/26942/26946.webp",
+          "thumbnailFile": "thumbs/26942/26946.webp"
+        }
+      ]
+    },
+    {
       "seriesId": "26941",
       "seriesName": "宝可梦30周年 什么是你的最爱？A款",
       "brand": "岭南通·羊城通",
@@ -1719,6 +2213,32 @@
       ]
     },
     {
+      "seriesId": "26936",
+      "seriesName": "宝可梦30周年 最初的伙伴 城都地区",
+      "brand": "岭南通·羊城通",
+      "cardCount": 3,
+      "cards": [
+        {
+          "cardId": "26937",
+          "cardName": "菊草叶",
+          "imageFile": "cards/26936/26937.webp",
+          "thumbnailFile": "thumbs/26936/26937.webp"
+        },
+        {
+          "cardId": "26938",
+          "cardName": "火球鼠",
+          "imageFile": "cards/26936/26938.webp",
+          "thumbnailFile": "thumbs/26936/26938.webp"
+        },
+        {
+          "cardId": "26939",
+          "cardName": "小锯鳄",
+          "imageFile": "cards/26936/26939.webp",
+          "thumbnailFile": "thumbs/26936/26939.webp"
+        }
+      ]
+    },
+    {
       "seriesId": "26931",
       "seriesName": "考贝拉软绵绵日记系列",
       "brand": "岭南通·羊城通",
@@ -1747,38 +2267,6 @@
           "cardName": "一起吃雪糕",
           "imageFile": "cards/26931/26935.webp",
           "thumbnailFile": "thumbs/26931/26935.webp"
-        }
-      ]
-    },
-    {
-      "seriesId": "26919",
-      "seriesName": "软萌MAO豆腐日记系列",
-      "brand": "岭南通·羊城通",
-      "cardCount": 4,
-      "cards": [
-        {
-          "cardId": "26921",
-          "cardName": "夜空看烟花",
-          "imageFile": "cards/26919/26921.webp",
-          "thumbnailFile": "thumbs/26919/26921.webp"
-        },
-        {
-          "cardId": "26923",
-          "cardName": "草地悄悄话",
-          "imageFile": "cards/26919/26923.webp",
-          "thumbnailFile": "thumbs/26919/26923.webp"
-        },
-        {
-          "cardId": "26925",
-          "cardName": "彩虹音乐会",
-          "imageFile": "cards/26919/26925.webp",
-          "thumbnailFile": "thumbs/26919/26925.webp"
-        },
-        {
-          "cardId": "26927",
-          "cardName": "玩偶小世界",
-          "imageFile": "cards/26919/26927.webp",
-          "thumbnailFile": "thumbs/26919/26927.webp"
         }
       ]
     },
@@ -1987,84 +2475,6 @@
           "cardName": "G",
           "imageFile": "cards/26832/26847.webp",
           "thumbnailFile": "thumbs/26832/26847.webp"
-        }
-      ]
-    },
-    {
-      "seriesId": "26943",
-      "seriesName": "宝可梦30周年 最初的伙伴 神奥地区",
-      "brand": "岭南通·羊城通",
-      "cardCount": 3,
-      "cards": [
-        {
-          "cardId": "26971",
-          "cardName": "草苗龟",
-          "imageFile": "cards/26943/26971.webp",
-          "thumbnailFile": "thumbs/26943/26971.webp"
-        },
-        {
-          "cardId": "26972",
-          "cardName": "小火焰猴",
-          "imageFile": "cards/26943/26972.webp",
-          "thumbnailFile": "thumbs/26943/26972.webp"
-        },
-        {
-          "cardId": "26973",
-          "cardName": "波加曼",
-          "imageFile": "cards/26943/26973.webp",
-          "thumbnailFile": "thumbs/26943/26973.webp"
-        }
-      ]
-    },
-    {
-      "seriesId": "26942",
-      "seriesName": "宝可梦30周年 最初的伙伴 丰缘地区",
-      "brand": "岭南通·羊城通",
-      "cardCount": 3,
-      "cards": [
-        {
-          "cardId": "26944",
-          "cardName": "火稚鸡",
-          "imageFile": "cards/26942/26944.webp",
-          "thumbnailFile": "thumbs/26942/26944.webp"
-        },
-        {
-          "cardId": "26945",
-          "cardName": "木守宫",
-          "imageFile": "cards/26942/26945.webp",
-          "thumbnailFile": "thumbs/26942/26945.webp"
-        },
-        {
-          "cardId": "26946",
-          "cardName": "水跃鱼",
-          "imageFile": "cards/26942/26946.webp",
-          "thumbnailFile": "thumbs/26942/26946.webp"
-        }
-      ]
-    },
-    {
-      "seriesId": "26936",
-      "seriesName": "宝可梦30周年 最初的伙伴 城都地区",
-      "brand": "岭南通·羊城通",
-      "cardCount": 3,
-      "cards": [
-        {
-          "cardId": "26937",
-          "cardName": "菊草叶",
-          "imageFile": "cards/26936/26937.webp",
-          "thumbnailFile": "thumbs/26936/26937.webp"
-        },
-        {
-          "cardId": "26938",
-          "cardName": "火球鼠",
-          "imageFile": "cards/26936/26938.webp",
-          "thumbnailFile": "thumbs/26936/26938.webp"
-        },
-        {
-          "cardId": "26939",
-          "cardName": "小锯鳄",
-          "imageFile": "cards/26936/26939.webp",
-          "thumbnailFile": "thumbs/26936/26939.webp"
         }
       ]
     },
@@ -7638,29 +8048,39 @@
       "seriesId": "21969",
       "seriesName": "王者荣耀合作款神话系列",
       "brand": "岭南通·羊城通",
+      "deprecated": true,
+      "deprecatedAt": "2026-12-14T01:03:19+00:00",
       "cardCount": 4,
       "cards": [
         {
           "cardId": "21970",
           "cardName": "诸葛亮",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/21969/21970.webp",
           "thumbnailFile": "thumbs/21969/21970.webp"
         },
         {
           "cardId": "21971",
           "cardName": "李白",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/21969/21971.webp",
           "thumbnailFile": "thumbs/21969/21971.webp"
         },
         {
           "cardId": "21972",
           "cardName": "公孙离",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/21969/21972.webp",
           "thumbnailFile": "thumbs/21969/21972.webp"
         },
         {
           "cardId": "21973",
           "cardName": "李信",
+          "deprecated": true,
+          "deprecatedAt": "2026-12-14T01:03:19+00:00",
           "imageFile": "cards/21969/21973.webp",
           "thumbnailFile": "thumbs/21969/21973.webp"
         }
