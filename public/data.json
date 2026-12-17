@@ -1,29 +1,93 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-14T01:03:19+00:00",
+  "generatedAt": "2026-12-17T02:14:49+00:00",
   "source": {
     "scope": "merged anonymous catalog archive (active + deprecated)",
     "cityCode": "01",
     "ctp": "05",
     "suitChannel": "4"
   },
-  "totalSeries": 328,
-  "totalCards": 1501,
-  "activeSeries": 314,
-  "activeCards": 1440,
+  "totalSeries": 331,
+  "totalCards": 1514,
+  "activeSeries": 317,
+  "activeCards": 1453,
   "deprecatedSeries": 14,
   "deprecatedCards": 61,
   "sync": {
-    "newSeries": 10,
-    "newCards": 52,
-    "newlyDeprecatedSeries": 3,
-    "newlyDeprecatedCards": 11,
+    "newSeries": 3,
+    "newCards": 13,
+    "newlyDeprecatedSeries": 0,
+    "newlyDeprecatedCards": 0,
     "restoredSeries": 0,
     "restoredCards": 0,
     "supersededSeries": 0,
     "supersededCards": 0
   },
   "series": [
+    {
+      "seriesId": "28607",
+      "seriesName": "萌浪兔 城市嘉年华系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "28614",
+          "cardName": "MOLANG城市嘉年华-SO CUTE款",
+          "imageFile": "cards/28607/28614.webp",
+          "thumbnailFile": "thumbs/28607/28614.webp"
+        },
+        {
+          "cardId": "28621",
+          "cardName": "MOLANG城市嘉年华-苹果糖款",
+          "imageFile": "cards/28607/28621.webp",
+          "thumbnailFile": "thumbs/28607/28621.webp"
+        },
+        {
+          "cardId": "28628",
+          "cardName": "MOLANG城市嘉年华-爆米花款",
+          "imageFile": "cards/28607/28628.webp",
+          "thumbnailFile": "thumbs/28607/28628.webp"
+        },
+        {
+          "cardId": "28635",
+          "cardName": "MOLANG城市嘉年华-糖果款",
+          "imageFile": "cards/28607/28635.webp",
+          "thumbnailFile": "thumbs/28607/28635.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28572",
+      "seriesName": "扁扁鼠出门系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "28579",
+          "cardName": "出游",
+          "imageFile": "cards/28572/28579.webp",
+          "thumbnailFile": "thumbs/28572/28579.webp"
+        },
+        {
+          "cardId": "28586",
+          "cardName": "吃饭",
+          "imageFile": "cards/28572/28586.webp",
+          "thumbnailFile": "thumbs/28572/28586.webp"
+        },
+        {
+          "cardId": "28594",
+          "cardName": "觅食",
+          "imageFile": "cards/28572/28594.webp",
+          "thumbnailFile": "thumbs/28572/28594.webp"
+        },
+        {
+          "cardId": "28598",
+          "cardName": "赏花",
+          "imageFile": "cards/28572/28598.webp",
+          "thumbnailFile": "thumbs/28572/28598.webp"
+        }
+      ]
+    },
     {
       "seriesId": "28530",
       "seriesName": "羊城通圣诞系列",
@@ -59,6 +123,44 @@
           "cardName": "5阿花",
           "imageFile": "cards/28530/28565.webp",
           "thumbnailFile": "thumbs/28530/28565.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28488",
+      "seriesName": "醒神仔幸福冬日",
+      "brand": "岭南通·羊城通",
+      "cardCount": 5,
+      "cards": [
+        {
+          "cardId": "28495",
+          "cardName": "猫猫唱诗班",
+          "imageFile": "cards/28488/28495.webp",
+          "thumbnailFile": "thumbs/28488/28495.webp"
+        },
+        {
+          "cardId": "28502",
+          "cardName": "无所事事",
+          "imageFile": "cards/28488/28502.webp",
+          "thumbnailFile": "thumbs/28488/28502.webp"
+        },
+        {
+          "cardId": "28509",
+          "cardName": "圣诞袜",
+          "imageFile": "cards/28488/28509.webp",
+          "thumbnailFile": "thumbs/28488/28509.webp"
+        },
+        {
+          "cardId": "28516",
+          "cardName": "圣诞花环",
+          "imageFile": "cards/28488/28516.webp",
+          "thumbnailFile": "thumbs/28488/28516.webp"
+        },
+        {
+          "cardId": "28523",
+          "cardName": "被窝好",
+          "imageFile": "cards/28488/28523.webp",
+          "thumbnailFile": "thumbs/28488/28523.webp"
         }
       ]
     },
@@ -1969,38 +2071,6 @@
       ]
     },
     {
-      "seriesId": "26919",
-      "seriesName": "软萌MAO豆腐日记系列",
-      "brand": "岭南通·羊城通",
-      "cardCount": 4,
-      "cards": [
-        {
-          "cardId": "26921",
-          "cardName": "夜空看烟花",
-          "imageFile": "cards/26919/26921.webp",
-          "thumbnailFile": "thumbs/26919/26921.webp"
-        },
-        {
-          "cardId": "26923",
-          "cardName": "草地悄悄话",
-          "imageFile": "cards/26919/26923.webp",
-          "thumbnailFile": "thumbs/26919/26923.webp"
-        },
-        {
-          "cardId": "26925",
-          "cardName": "彩虹音乐会",
-          "imageFile": "cards/26919/26925.webp",
-          "thumbnailFile": "thumbs/26919/26925.webp"
-        },
-        {
-          "cardId": "26927",
-          "cardName": "玩偶小世界",
-          "imageFile": "cards/26919/26927.webp",
-          "thumbnailFile": "thumbs/26919/26927.webp"
-        }
-      ]
-    },
-    {
       "seriesId": "26943",
       "seriesName": "宝可梦30周年 最初的伙伴 神奥地区",
       "brand": "岭南通·羊城通",
@@ -2267,6 +2337,38 @@
           "cardName": "一起吃雪糕",
           "imageFile": "cards/26931/26935.webp",
           "thumbnailFile": "thumbs/26931/26935.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "26919",
+      "seriesName": "软萌MAO豆腐日记系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "26921",
+          "cardName": "夜空看烟花",
+          "imageFile": "cards/26919/26921.webp",
+          "thumbnailFile": "thumbs/26919/26921.webp"
+        },
+        {
+          "cardId": "26923",
+          "cardName": "草地悄悄话",
+          "imageFile": "cards/26919/26923.webp",
+          "thumbnailFile": "thumbs/26919/26923.webp"
+        },
+        {
+          "cardId": "26925",
+          "cardName": "彩虹音乐会",
+          "imageFile": "cards/26919/26925.webp",
+          "thumbnailFile": "thumbs/26919/26925.webp"
+        },
+        {
+          "cardId": "26927",
+          "cardName": "玩偶小世界",
+          "imageFile": "cards/26919/26927.webp",
+          "thumbnailFile": "thumbs/26919/26927.webp"
         }
       ]
     },
