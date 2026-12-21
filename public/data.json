@@ -1,21 +1,21 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-17T02:14:49+00:00",
+  "generatedAt": "2026-12-21T01:05:51+00:00",
   "source": {
     "scope": "merged anonymous catalog archive (active + deprecated)",
     "cityCode": "01",
     "ctp": "05",
     "suitChannel": "4"
   },
-  "totalSeries": 331,
-  "totalCards": 1514,
-  "activeSeries": 317,
-  "activeCards": 1453,
+  "totalSeries": 332,
+  "totalCards": 1517,
+  "activeSeries": 318,
+  "activeCards": 1456,
   "deprecatedSeries": 14,
   "deprecatedCards": 61,
   "sync": {
-    "newSeries": 3,
-    "newCards": 13,
+    "newSeries": 1,
+    "newCards": 3,
     "newlyDeprecatedSeries": 0,
     "newlyDeprecatedCards": 0,
     "restoredSeries": 0,
@@ -24,6 +24,32 @@
     "supersededCards": 0
   },
   "series": [
+    {
+      "seriesId": "28642",
+      "seriesName": "ROSYDOEDIAN LIFE",
+      "brand": "岭南通·羊城通",
+      "cardCount": 3,
+      "cards": [
+        {
+          "cardId": "28649",
+          "cardName": "捣蛋日常",
+          "imageFile": "cards/28642/28649.webp",
+          "thumbnailFile": "thumbs/28642/28649.webp"
+        },
+        {
+          "cardId": "28656",
+          "cardName": "吹毛沙龙",
+          "imageFile": "cards/28642/28656.webp",
+          "thumbnailFile": "thumbs/28642/28656.webp"
+        },
+        {
+          "cardId": "28663",
+          "cardName": "软窝贴贴",
+          "imageFile": "cards/28642/28663.webp",
+          "thumbnailFile": "thumbs/28642/28663.webp"
+        }
+      ]
+    },
     {
       "seriesId": "28607",
       "seriesName": "萌浪兔 城市嘉年华系列",
