@@ -15,7 +15,7 @@
 - **历史归档**：保留接口不再返回的历史系列与卡面并标注为 `已下架`（支持重新上架自动恢复；同名同图换 ID 重发的系列会自动跳过合并并清理冗余副本）
 - **图像优化**：自动转换并生成 WebP 高清原图及缩略图
 - **前端交互**：采用轻盈清透的毛玻璃设计、状态筛选（全部 / 在架 / 已下架）、系列与卡面即时检索、高清大图模态预览与全端自适应布局
-- **自动部署**：基于 GitHub Actions 实现数据同步与 GitHub Pages 自动化持续部署
+- **自动部署**：通过本地或国内主机定时同步数据并推送至仓库，由 GitHub Actions 自动校验并部署至 GitHub Pages
 
 ---
 
@@ -45,7 +45,7 @@ python -m http.server 3000 -b 127.0.0.1
 
 ```text
 .
-├─ .github/workflows/sync-pages.yml  # 定时同步与 Pages 部署工作流
+├─ .github/workflows/sync-pages.yml  # 数据校验与 Pages 部署工作流
 ├─ index.html                        # 页面结构
 ├─ styles.css                        # 页面样式（极简毛玻璃风格）
 ├─ app.js                            # 页面渲染、即时搜索与大图预览
@@ -92,14 +92,15 @@ suitChannel=4
 
 ## GitHub Pages 自动化部署
 
-仓库配置了 `.github/workflows/sync-pages.yml` 工作流，会在以下场景自动同步数据并重新部署：
+由于上游图片服务器（`wuqa.lingnanpass.com:7574`）在海外网络环境下无法直连，数据同步不再由 GitHub 托管 Runner 定时执行，而是改为在本地或国内主机（如 Armbian 配合 `systemd timer`）定时运行 `crawler.py` 并将变更推送至 `main` 分支。
 
-- 推送代码至 `main` 分支时
-- 每天香港时间（UTC+8）04:17 定时触发
+仓库配置的 `.github/workflows/sync-pages.yml` 工作流负责数据校验与站点发布，会在以下场景自动触发：
+
+- 推送代码或卡面数据至 `main` 分支时
 - 在 GitHub 仓库 Actions 页面手动触发（`workflow_dispatch`）
 
 **启用前配置**：
-在仓库 **Settings > Pages > Build and deployment** 中将 **Source** 选择为 **GitHub Actions**，并确保 Actions 工作流具备对仓库的写入权限（`Read and write permissions`）。
+在仓库 **Settings > Pages > Build and deployment** 中将 **Source** 选择为 **GitHub Actions** 即可（工作流仅需读取仓库内容并部署 Pages，无需仓库写入权限）。
 
 ---
 
