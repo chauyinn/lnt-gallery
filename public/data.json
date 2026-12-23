@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-21T01:05:51+00:00",
+  "generatedAt": "2026-12-23T03:19:22+00:00",
   "source": {
     "scope": "merged anonymous catalog archive (active + deprecated)",
     "cityCode": "01",
@@ -9,17 +9,17 @@
   },
   "totalSeries": 332,
   "totalCards": 1517,
-  "activeSeries": 318,
-  "activeCards": 1456,
-  "deprecatedSeries": 14,
-  "deprecatedCards": 61,
+  "activeSeries": 319,
+  "activeCards": 1462,
+  "deprecatedSeries": 13,
+  "deprecatedCards": 55,
   "sync": {
-    "newSeries": 1,
-    "newCards": 3,
+    "newSeries": 0,
+    "newCards": 0,
     "newlyDeprecatedSeries": 0,
     "newlyDeprecatedCards": 0,
-    "restoredSeries": 0,
-    "restoredCards": 0,
+    "restoredSeries": 1,
+    "restoredCards": 6,
     "supersededSeries": 0,
     "supersededCards": 0
   },
@@ -3418,55 +3418,41 @@
       "seriesId": "26296",
       "seriesName": "EXO 联名全国交通卡",
       "brand": "岭南通·羊城通",
-      "deprecated": true,
-      "deprecatedAt": "2026-11-17T06:22:28+00:00",
       "cardCount": 6,
       "cards": [
         {
           "cardId": "26303",
           "cardName": "EXO",
-          "deprecated": true,
-          "deprecatedAt": "2026-11-17T06:22:28+00:00",
           "imageFile": "cards/26296/26303.webp",
           "thumbnailFile": "thumbs/26296/26303.webp"
         },
         {
           "cardId": "26310",
           "cardName": "SUHO",
-          "deprecated": true,
-          "deprecatedAt": "2026-11-17T06:22:28+00:00",
           "imageFile": "cards/26296/26310.webp",
           "thumbnailFile": "thumbs/26296/26310.webp"
         },
         {
           "cardId": "26317",
           "cardName": "CHANYEOL",
-          "deprecated": true,
-          "deprecatedAt": "2026-11-17T06:22:28+00:00",
           "imageFile": "cards/26296/26317.webp",
           "thumbnailFile": "thumbs/26296/26317.webp"
         },
         {
           "cardId": "26324",
           "cardName": "D.O.",
-          "deprecated": true,
-          "deprecatedAt": "2026-11-17T06:22:28+00:00",
           "imageFile": "cards/26296/26324.webp",
           "thumbnailFile": "thumbs/26296/26324.webp"
         },
         {
           "cardId": "26331",
           "cardName": "KAI",
-          "deprecated": true,
-          "deprecatedAt": "2026-11-17T06:22:28+00:00",
           "imageFile": "cards/26296/26331.webp",
           "thumbnailFile": "thumbs/26296/26331.webp"
         },
         {
           "cardId": "26338",
           "cardName": "SEHUN",
-          "deprecated": true,
-          "deprecatedAt": "2026-11-17T06:22:28+00:00",
           "imageFile": "cards/26296/26338.webp",
           "thumbnailFile": "thumbs/26296/26338.webp"
         }
