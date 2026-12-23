@@ -1,29 +1,143 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T03:19:22+00:00",
+  "generatedAt": "2026-12-23T20:31:23+00:00",
   "source": {
     "scope": "merged anonymous catalog archive (active + deprecated)",
     "cityCode": "01",
     "ctp": "05",
     "suitChannel": "4"
   },
-  "totalSeries": 332,
-  "totalCards": 1517,
-  "activeSeries": 319,
-  "activeCards": 1462,
+  "totalSeries": 335,
+  "totalCards": 1532,
+  "activeSeries": 322,
+  "activeCards": 1477,
   "deprecatedSeries": 13,
   "deprecatedCards": 55,
   "sync": {
-    "newSeries": 0,
-    "newCards": 0,
+    "newSeries": 3,
+    "newCards": 15,
     "newlyDeprecatedSeries": 0,
     "newlyDeprecatedCards": 0,
-    "restoredSeries": 1,
-    "restoredCards": 6,
+    "restoredSeries": 0,
+    "restoredCards": 0,
     "supersededSeries": 0,
     "supersededCards": 0
   },
   "series": [
+    {
+      "seriesId": "28761",
+      "seriesName": "原田治OSAMU GOODS 50周年 第一弹",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "28768",
+          "cardName": "Jack",
+          "imageFile": "cards/28761/28768.webp",
+          "thumbnailFile": "thumbs/28761/28768.webp"
+        },
+        {
+          "cardId": "28775",
+          "cardName": "Jill",
+          "imageFile": "cards/28761/28775.webp",
+          "thumbnailFile": "thumbs/28761/28775.webp"
+        },
+        {
+          "cardId": "28782",
+          "cardName": "Cat",
+          "imageFile": "cards/28761/28782.webp",
+          "thumbnailFile": "thumbs/28761/28782.webp"
+        },
+        {
+          "cardId": "28789",
+          "cardName": "Dog",
+          "imageFile": "cards/28761/28789.webp",
+          "thumbnailFile": "thumbs/28761/28789.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28705",
+      "seriesName": "迷宫饭 圣诞奇遇系列",
+      "brand": "岭南通·羊城通",
+      "cardCount": 7,
+      "cards": [
+        {
+          "cardId": "28712",
+          "cardName": "玛露西尔",
+          "imageFile": "cards/28705/28712.webp",
+          "thumbnailFile": "thumbs/28705/28712.webp"
+        },
+        {
+          "cardId": "28719",
+          "cardName": "法琳",
+          "imageFile": "cards/28705/28719.webp",
+          "thumbnailFile": "thumbs/28705/28719.webp"
+        },
+        {
+          "cardId": "28726",
+          "cardName": "莱欧斯",
+          "imageFile": "cards/28705/28726.webp",
+          "thumbnailFile": "thumbs/28705/28726.webp"
+        },
+        {
+          "cardId": "28733",
+          "cardName": "伊津津美",
+          "imageFile": "cards/28705/28733.webp",
+          "thumbnailFile": "thumbs/28705/28733.webp"
+        },
+        {
+          "cardId": "28740",
+          "cardName": "米斯伦",
+          "imageFile": "cards/28705/28740.webp",
+          "thumbnailFile": "thumbs/28705/28740.webp"
+        },
+        {
+          "cardId": "28747",
+          "cardName": "卡布尔",
+          "imageFile": "cards/28705/28747.webp",
+          "thumbnailFile": "thumbs/28705/28747.webp"
+        },
+        {
+          "cardId": "28754",
+          "cardName": "希斯尔",
+          "imageFile": "cards/28705/28754.webp",
+          "thumbnailFile": "thumbs/28705/28754.webp"
+        }
+      ]
+    },
+    {
+      "seriesId": "28670",
+      "seriesName": "土豆里的老鼠",
+      "brand": "岭南通·羊城通",
+      "cardCount": 4,
+      "cards": [
+        {
+          "cardId": "28677",
+          "cardName": "土豆里的老鼠-冬日雪鼠",
+          "imageFile": "cards/28670/28677.webp",
+          "thumbnailFile": "thumbs/28670/28677.webp"
+        },
+        {
+          "cardId": "28684",
+          "cardName": "土豆里的老鼠-宇宙与我孰重",
+          "imageFile": "cards/28670/28684.webp",
+          "thumbnailFile": "thumbs/28670/28684.webp"
+        },
+        {
+          "cardId": "28687",
+          "cardName": "土豆里的老鼠-寻宝游戏",
+          "imageFile": "cards/28670/28687.webp",
+          "thumbnailFile": "thumbs/28670/28687.webp"
+        },
+        {
+          "cardId": "28698",
+          "cardName": "土豆里的老鼠-星星薯片",
+          "imageFile": "cards/28670/28698.webp",
+          "thumbnailFile": "thumbs/28670/28698.webp"
+        }
+      ]
+    },
     {
       "seriesId": "28642",
       "seriesName": "ROSYDOEDIAN LIFE",
